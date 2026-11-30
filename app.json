@@ -15,10 +15,19 @@
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
-      }
+      },
+      "package": "com.riyakarki12.attendancegexp"
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "aea53b09-1d17-42a7-944d-7b2820427118"
+      }
+    },
+    "plugins": [
+      "expo-secure-store"
+    ]
   }
 }
